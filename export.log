@@ -1,0 +1,16 @@
+ARTIFACT base-512x320.bf16 NCTHW (1, 3, 9, 320, 512) peak_allocated 1032789504 peak_reserved 1476395008
+ARTIFACT base-832x480.bf16 NCTHW (1, 3, 9, 480, 832) peak_allocated 2418338304 peak_reserved 3443523584
+ARTIFACT src-512x320.bf16 NCTHW (1, 3, 9, 320, 512) peak_allocated 1030729216 peak_reserved 1459617792
+ARTIFACT src-832x480.bf16 NCTHW (1, 3, 9, 480, 832) peak_allocated 2418330112 peak_reserved 3426746368
+base-512x320.mp4 {'codec_name': 'h264', 'width': 512, 'height': 320, 'avg_frame_rate': '9/1', 'duration': '1.000000', 'nb_read_frames': '9'}
+src-512x320.mp4 {'codec_name': 'h264', 'width': 512, 'height': 320, 'avg_frame_rate': '9/1', 'duration': '1.000000', 'nb_read_frames': '9'}
+base-832x480.mp4 {'codec_name': 'h264', 'width': 832, 'height': 480, 'avg_frame_rate': '9/1', 'duration': '1.000000', 'nb_read_frames': '9'}
+src-832x480.mp4 {'codec_name': 'h264', 'width': 832, 'height': 480, 'avg_frame_rate': '9/1', 'duration': '1.000000', 'nb_read_frames': '9'}
+b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc  base-512x320.bf16
+b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac  base-832x480.bf16
+b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc  src-512x320.bf16
+b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac  src-832x480.bf16
+924af46cff9755dce2ee5739a9afa4f539e2d1c40d39dc9b44f7e9ebe7a2c7e6  base-512x320.mp4
+23873018171088c6e45d1bb831b137b2dabeeb56c0803c923e0928ab7979738f  base-832x480.mp4
+924af46cff9755dce2ee5739a9afa4f539e2d1c40d39dc9b44f7e9ebe7a2c7e6  src-512x320.mp4
+23873018171088c6e45d1bb831b137b2dabeeb56c0803c923e0928ab7979738f  src-832x480.mp4

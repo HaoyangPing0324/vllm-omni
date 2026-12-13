@@ -1,0 +1,27 @@
+/case/base/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+2.13.0+cu130 NVIDIA H20 92000
+There are modules in AutoencoderKLWan that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+WanVaeFastPathReport(level='lossless', installed=True, family='wan', reason=None, patched={'WanDecoder3d': 1, 'WanCausalConv3d': 34, 'WanRMS_norm': 30, 'WanResidualBlock': 14, 'WanResample': 3, 'WanUpsample': 3}, fused_silu_dtypes=('bfloat16', 'float16'), channels_last=False)
+8 12 0 572.17 {'equal': 94, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} c587cff159060d4e37683e33553701a3fbd3aaf9a36b8b62005eae09b4e38e19
+8 12 1 23.71 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} c587cff159060d4e37683e33553701a3fbd3aaf9a36b8b62005eae09b4e38e19
+8 12 2 23.37 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} c587cff159060d4e37683e33553701a3fbd3aaf9a36b8b62005eae09b4e38e19
+8 12 3 23.15 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} c587cff159060d4e37683e33553701a3fbd3aaf9a36b8b62005eae09b4e38e19
+8 12 4 23.23 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} c587cff159060d4e37683e33553701a3fbd3aaf9a36b8b62005eae09b4e38e19
+8 12 5 23.51 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} c587cff159060d4e37683e33553701a3fbd3aaf9a36b8b62005eae09b4e38e19
+40 64 0 1297.15 {'equal': 94, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc
+ARTIFACT base-512x320.bf16 NCTHW (1, 3, 9, 320, 512) peak_allocated 1032789504 peak_reserved 1476395008
+40 64 1 71.02 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc
+40 64 2 71.02 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc
+40 64 3 70.97 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc
+40 64 4 70.92 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc
+40 64 5 71.07 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b5807e779660d0eb0a3514a3630eb20fb4c6c1b3ec9d669dd256e62a860971fc
+60 104 0 2701.83 {'equal': 94, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac
+ARTIFACT base-832x480.bf16 NCTHW (1, 3, 9, 480, 832) peak_allocated 2418338304 peak_reserved 3443523584
+60 104 1 158.22 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac
+60 104 2 157.61 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac
+60 104 3 157.56 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac
+60 104 4 157.56 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac
+60 104 5 157.81 {'equal': 0, 'not_equal': 0, 'declined_memory': 0, 'declined_oom': 0} b9b3b0de342350b10246a6886b1687075f057f19e8997021d25dd3228a2dacac
